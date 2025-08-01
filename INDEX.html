@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVault - Premium Tech Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__brand">
+                <h2>TechVault</h2>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link">Home</a></li>
+                <li><a href="#products" class="nav__link">Products</a></li>
+                <li><a href="#categories" class="nav__link">Categories</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            <div class="nav__actions">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search products...">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="theme-toggle" title="Toggle theme">🌙</button>
+                <button class="cart-btn">
+                    🛒
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__content">
+            <h1 class="hero__title">Discover Tomorrow's Technology Today</h1>
+            <p class="hero__subtitle">Explore our curated collection of cutting-edge tech products designed to enhance your digital lifestyle</p>
+            <div class="hero__actions">
+                <button class="btn btn--primary btn--lg">Shop Now</button>
+                <button class="btn btn--outline btn--lg">Explore Categories</button>
+            </div>
+        </div>
+        <div class="hero__visual">
+            <img src="https://pplx-res.cloudinary.com/image/upload/v1748632739/pplx_project_search_images/c07b6a8db681ff5e16a4c32e1bd636e000ca4231.jpg" alt="Modern Tech Showroom" class="hero__image">
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-subtitle">Handpicked premium tech products for the modern user</p>
+            </div>
+            
+            <div class="products-controls">
+                <div class="filter-controls">
+                    <select class="form-control filter-select" id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="Smartphones">Smartphones</option>
+                        <option value="Laptops">Laptops</option>
+                        <option value="Smart Home">Smart Home</option>
+                        <option value="Gaming">Gaming</option>
+                        <option value="Wearables">Wearables</option>
+                        <option value="Audio">Audio</option>
+                    </select>
+                    <select class="form-control filter-select" id="sortFilter">
+                        <option value="default">Sort by</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+                <button class="btn btn--secondary" id="compareBtn">Compare Selected</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop by Category</h2>
+                <p class="section-subtitle">Find exactly what you're looking for</p>
+            </div>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Categories will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="product-showcase">
+        <div class="container">
+            <div class="showcase-content">
+                <div class="showcase-text">
+                    <h2>Innovation Meets Performance</h2>
+                    <p>Experience the future with our flagship products designed to push the boundaries of technology.</p>
+                    <ul class="showcase-features">
+                        <li>✨ AI-Powered Intelligence</li>
+                        <li>🔋 Extended Battery Life</li>
+                        <li>🛡️ Advanced Security</li>
+                        <li>🌐 Seamless Connectivity</li>
+                    </ul>
+                    <button class="btn btn--primary btn--lg">Explore Technology</button>
+                </div>
+                <div class="showcase-visual">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754037894/pplx_project_search_images/3894e70c35f5e5ed9ce61dfc525c0bbcbbd1363e.jpg" alt="Tech Gadgets Showcase">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechVault</h3>
+                    <p>Your premium destination for cutting-edge technology products.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank">📘 Facebook</a>
+                        <a href="#" target="_blank">🐦 Twitter</a>
+                        <a href="#" target="_blank">📷 Instagram</a>
+                        <a href="#" target="_blank">💼 LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Support Center</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with our latest products and offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn--primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechVault. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal hidden" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar hidden" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: <span id="cartTotal">$0</span></strong>
+            </div>
+            <button class="btn btn--primary btn--full-width">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget">
+        <button class="chat-toggle">💬</button>
+        <div class="chat-content hidden">
+            <div class="chat-header">
+                <h4>Live Support</h4>
+                <button class="chat-close">×</button>
+            </div>
+            <div class="chat-messages">
+                <div class="chat-message bot">
+                    <p>Hi! How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" class="chat-input" placeholder="Type your message...">
+                <button class="chat-send">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
